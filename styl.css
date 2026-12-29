@@ -1,0 +1,189 @@
+/* Vzhled vychází z chaty: červená prkna, bílé lišty oken a rohů, vřes na okně. Písma: SIL Open Font License. */
+@font-face{font-family:"Zilla Slab";font-weight:600;font-display:swap;src:url(pisma/zilla-slab-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Zilla Slab";font-weight:600;font-display:swap;src:url(pisma/zilla-slab-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+02BB-02DC,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Zilla Slab";font-weight:700;font-display:swap;src:url(pisma/zilla-slab-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Zilla Slab";font-weight:700;font-display:swap;src:url(pisma/zilla-slab-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+02BB-02DC,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(pisma/figtree-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(pisma/figtree-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+02BB-02DC,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+
+:root{color-scheme:light;--red:#a3301b;--deep:#48130c;--pink:#f5bccd;--hot:#b0215a;--green:#2b5726;--grass:#e1eecb;--ink:#2b1410;--soft:#6b4a43;--line:#e6d5d0;--kraj:max(20px,calc((100vw - 1240px)/2));--stin:0 1px 2px #2b14104d,0 18px 40px -18px #2b141099}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(min(11vw,44px),5.4vw,78px);letter-spacing:-.015em}
+h2{font-size:clamp(34px,4.4vw,58px);letter-spacing:-.01em}
+h3{font-size:24px}
+p{margin:0;max-width:60ch}
+a{color:inherit;text-underline-offset:4px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.prkna :focus-visible,.top :focus-visible,.contact :focus-visible{outline-color:#fff}
+.band{padding:clamp(60px,8vw,116px) var(--kraj)}
+/* prkna s jemnou kresbou dřeva a různým odstínem */
+.prkna{color:#fff;background-color:var(--red);background-image:
+ repeating-linear-gradient(#0000 0 45px,#48130c70 45px 46px,#48130c40 46px 47px,#ffffff14 47px 48px),
+ repeating-linear-gradient(#48130c24 0 48px,#0000 48px 96px,#48130c14 96px 144px,#ffffff0a 144px 240px)}
+.head{display:grid;gap:16px;margin-bottom:clamp(28px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 28px;border:0;border-radius:4px;background:var(--hot);color:#fff;font-weight:700;text-decoration:none;transition:background .15s}
+.btn:hover{background:#8b1545}.btn:disabled{opacity:.6;cursor:wait}
+.light{background:#fff;color:var(--deep)}.light:hover{background:var(--pink)}
+.note{font-size:15px;color:var(--soft)}
+
+.top{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;align-items:center;gap:10px 26px;padding:8px var(--kraj)}
+.top>a:first-child{font:700 22px/1.1 "Zilla Slab",serif;margin-right:auto;text-decoration:none;padding-block:10px}
+.top nav{display:flex;gap:clamp(14px,1.8vw,26px)}
+.top nav a{text-decoration:none;font-weight:500;padding-block:10px}.top nav a:hover{text-decoration:underline}
+.top .btn{min-height:44px;padding:6px 20px}
+#menu{display:none;width:44px;height:44px;border:0;border-radius:4px;background:#ffffff1f;color:#fff;padding:0}
+#menu svg{display:block;margin:auto}
+
+/* bílá svislá lišta mezi prkny a fotkou je rohová lišta chaty */
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);min-height:min(820px,calc(100svh - 60px))}
+.hero>div{padding:clamp(36px,5vw,80px) clamp(24px,4.5vw,72px) clamp(36px,5vw,72px) var(--kraj);display:grid;gap:26px;align-content:center}
+.hero p{font-size:clamp(18px,1.5vw,21px);max-width:44ch}
+.hero picture{border-left:clamp(12px,1.3vw,20px) solid #fff;box-shadow:-10px 0 22px -10px #2b1410b0;position:relative}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:-12px}
+.wk button{min-height:68px;border:0;border-radius:4px;background:#fff;color:var(--ink);padding:8px;line-height:1.3;font-weight:700;box-shadow:var(--stin)}
+.wk span{display:block;font-size:14px;font-weight:600;color:var(--green)}
+.wk button:hover:enabled{background:var(--pink)}
+.wk button:disabled{background:#6e1c0f;color:#f0cfc7;box-shadow:none;cursor:not-allowed}.wk :disabled span{color:inherit;font-weight:500}
+
+.dalsi{justify-self:start;min-height:44px;margin-top:-12px;padding:8px 0;border:0;background:none;color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:5px}.dalsi:hover{color:var(--pink)}
+
+.facts{background:var(--pink);color:var(--deep);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:34px}
+.facts b{display:block;font:700 clamp(24px,2.5vw,34px)/1.1 "Zilla Slab",serif}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.ticks{list-style:none;margin:32px 0 0;padding:0}
+.ticks li{padding:14px 0 14px 40px;border-top:1px solid var(--line);font-size:19px;font-weight:500;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cpath d='M3 12l5 5L19 5' fill='none' stroke='%23b0215a' stroke-width='3'/%3E%3C/svg%3E") 4px 18px no-repeat}
+.okno{padding:0;position:relative}
+.okno img{width:100%;aspect-ratio:1/1.02;object-fit:cover;border-radius:4px}
+.okno img+img{position:absolute;width:44%;aspect-ratio:1;right:-14px;bottom:-34px;border:12px solid #fff;border-radius:2px;box-shadow:var(--stin)}
+
+.areal{background:var(--pink);color:var(--deep)}
+.areal h2{max-width:18ch}
+.trojice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
+.trojice svg{display:block;width:clamp(120px,13vw,180px);margin-bottom:18px}
+.trojice h3{font-size:30px;margin-bottom:8px}.trojice p{font-size:18px}
+.areal .note{color:var(--deep);margin-top:clamp(24px,3vw,40px)}
+
+/* krajina mění barvy podle zvoleného období */
+.krajina{--nebe1:#f9d3df;--nebe2:#fff3e2;--h1:#c9a3bb;--h2:#a07f9d;--h3:#7f9a5c;--h4:#4d7a3a;--h5:#2b5726;--strom:#1d4219;position:relative;background:linear-gradient(var(--nebe1),var(--nebe2));overflow:hidden}
+[data-obdobi=Zima] .krajina{--nebe1:#a9c9e8;--nebe2:#fbe3e6;--h1:#dbe6f3;--h2:#bccde2;--h3:#e6eef6;--h4:#f3f7fb;--h5:#fff;--strom:#2c5140}
+[data-obdobi=Jaro] .krajina{--nebe1:#bfe3ee;--nebe2:#fdf6dc;--h1:#b9c8dc;--h2:#8faec0;--h3:#a9c86f;--h4:#7fb04c;--h5:#4f8a35;--strom:#2b5f2b}
+[data-obdobi=Podzim] .krajina{--nebe1:#f7b98e;--nebe2:#fff0cf;--h1:#c99bab;--h2:#a5718a;--h3:#d98a3a;--h4:#a8562a;--h5:#6e4a24;--strom:#3d3a1c}
+.krajina svg{display:block;width:100%;height:clamp(400px,42vw,600px)}
+.krajina path,.krajina circle{transition:fill .5s}
+.krajina .head{position:absolute;inset:clamp(36px,5vw,72px) var(--kraj) auto;margin:0;z-index:1;color:var(--deep)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:46px;padding:8px 22px;border:0;border-radius:4px;background:#ffffffd9;color:var(--deep);font-weight:700}
+.tabs [aria-pressed=true]{background:var(--deep);color:#fff}
+.vikend{background:var(--grass);padding-top:clamp(40px,5vw,64px)}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
+.days h3{font-size:34px;color:var(--green);margin-bottom:14px}
+.days p{font-size:18px}.days p+p{margin-top:12px}
+
+.gal{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:repeat(2,clamp(150px,23vw,320px));gap:12px;padding-inline:var(--kraj)}
+.gal button{padding:0;border:0;background:none;overflow:hidden;border-radius:4px}
+.gal button:first-child{grid-row:span 2}
+.gal img{height:100%;width:100%;object-fit:cover;transition:transform .5s}.gal button:hover img{transform:scale(1.03)}
+dialog{border:0;padding:0;background:none;max-width:min(1100px,94vw);color:#fff}
+dialog::backdrop{background:#210906f2}
+dialog img{max-height:80vh;border-radius:4px;margin:auto}
+dialog div{display:flex;align-items:center;gap:10px;padding-top:12px}dialog p{margin-right:auto}
+dialog button{flex:none;width:48px;height:48px;border:0;border-radius:4px;background:#fff;color:var(--deep);font-size:22px}
+
+.trips{background:var(--green);color:#fff}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,52px) clamp(24px,4vw,64px)}
+.tl div{display:grid;gap:8px;align-content:start}
+.tl img{width:100%;aspect-ratio:3/2;object-fit:cover;border:8px solid #fff;border-radius:2px;margin-bottom:10px}
+.autori{margin-top:44px;font-size:14px;color:#d8edbd;max-width:none}
+.tl h3{font-size:27px}
+.tl small{font-size:15px;color:#d8edbd;font-weight:600}
+.tl a{font-weight:600;padding:8px 0;justify-self:start}
+
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:18px 10px 18px 0;border-bottom:1px solid var(--line)}
+tbody th{font-size:19px}
+td{font:700 clamp(20px,2.2vw,28px) "Zilla Slab",serif;white-space:nowrap}
+thead th{font-size:15px;color:var(--soft);font-weight:600}
+tbody small{display:block;font-weight:400;color:var(--soft);font-size:15px}
+.plus{margin:0;background:var(--grass);border-radius:4px;padding:clamp(24px,3vw,44px);display:grid;gap:20px}
+.plus div{display:grid;gap:2px}.plus dt{font-weight:700}.plus dd{margin:0}.plus b{font:700 26px "Zilla Slab",serif}
+
+.book{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:#fff;color:var(--ink);border:clamp(8px,1.1vw,16px) solid #fff;border-radius:4px;box-shadow:var(--stin)}
+.book :focus-visible{outline-color:var(--hot)!important}
+.pick{padding:clamp(14px,2.6vw,36px)}
+.calhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;font-size:19px}
+.calhead button{width:48px;height:48px;border:0;border-radius:4px;background:var(--grass);color:var(--green);font-size:20px}.calhead button:disabled{opacity:.35;cursor:default}
+.months{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.months h3{font-size:21px;text-align:center;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:3px;text-align:center}
+.grid span{font-size:13px;color:var(--soft)}
+.grid button{height:44px;border:0;background:none;padding:0;font-size:16px;font-weight:600;border-radius:4px}
+.grid button:hover:enabled{background:var(--pink)}
+.grid button:disabled{color:#a48f8a;font-weight:400;cursor:not-allowed}
+.grid .busy{text-decoration:line-through;background:#f3ebe9}
+.grid .in{background:var(--pink);border-radius:0}
+.grid .end,.grid .end:hover:enabled{background:var(--hot);color:#fff}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}
+.wide{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:50px;padding:9px 12px;border:1.5px solid #a98b85;border-radius:4px;background:#fff;font-size:16px;font-weight:400}
+.check{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:500;font-size:16px}
+.check input{width:22px;min-height:22px;height:22px;flex:none;accent-color:var(--hot)}
+.past{position:absolute;left:-9999px}
+.sum{background:var(--pink);color:var(--deep);padding:clamp(20px,2.6vw,36px)}
+.sum>div{position:sticky;top:88px;display:grid;gap:18px}
+.sum h3{font-size:28px}
+.sum dl{margin:0}.sum dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #48130c33}
+.sum dd{margin:0;font-weight:700;text-align:right}
+.sum .note{color:var(--deep)}
+.total{font:700 clamp(40px,4vw,56px)/1 "Zilla Slab",serif}
+.sum .btn{width:100%}
+#msg{font-weight:600}#msg:empty{display:none}
+.hotovo{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(28px,5vw,64px);display:grid;gap:16px;box-shadow:var(--stin)}
+
+details{border-bottom:1px solid var(--line)}
+summary{padding:20px 0;font-weight:700;font-size:19px;cursor:pointer}
+details p{padding-bottom:22px}
+.contact{background:var(--deep);color:#fff}
+.contact dl{margin:28px 0;display:grid;gap:18px}.contact dt{font-size:15px;color:var(--pink)}.contact dd{margin:0;font:700 26px/1.25 "Zilla Slab",serif;overflow-wrap:anywhere}
+.contact img{width:100%;aspect-ratio:1.1;object-fit:cover;border:12px solid #fff;border-radius:2px}
+footer{background:#300b06;color:#efd3cc;padding:28px var(--kraj);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.text{max-width:760px;margin:auto;padding:clamp(40px,6vw,80px) 20px;display:grid;gap:16px}
+.text h1{font-size:clamp(36px,5vw,54px)}.text h2{font-size:26px;margin-top:20px}.text p{max-width:none}
+
+@media(max-width:1000px){
+#menu{display:block}
+.top nav{display:none;order:9;width:100%;flex-direction:column;gap:0;padding-bottom:8px}
+.top.otevreno{flex-wrap:wrap}.top.otevreno nav{display:flex}
+.top nav a{padding-block:13px;border-top:1px solid #ffffff2b;font-size:18px}
+.book{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:800px){
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}
+.hero picture{order:-1;border:0;border-bottom:12px solid #fff;height:min(62vw,46svh);box-shadow:0 8px 18px -8px #2b1410b0}
+.hero picture img{object-position:50% 78%}
+.hero>div{padding:32px 20px 44px;gap:20px}
+.two{grid-template-columns:minmax(0,1fr)}
+.facts,.tl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.okno{margin-bottom:34px}.okno img+img{right:0}
+.krajina svg{height:440px;width:1056px;margin:130px 0 0 calc(50vw - 725px)}
+}
+@media(max-width:620px){
+.days,.tl,.trojice,.months{grid-template-columns:minmax(0,1fr)}.months>:nth-child(2){display:none}
+.wk{grid-template-columns:repeat(2,minmax(0,1fr))}
+form{grid-template-columns:minmax(0,1fr)}form .pul{grid-column:auto}
+.tl{gap:40px}.trojice{gap:32px}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}
+.gal button{aspect-ratio:1}.gal button:first-child{grid-row:auto;grid-column:1/-1;aspect-ratio:1.15}
+.tabs button{padding-inline:16px}
+.top>a:first-child{font-size:19px}.top .btn{padding-inline:14px}.top{gap:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

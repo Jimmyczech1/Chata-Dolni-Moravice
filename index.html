@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Červená Chata v Dolní Moravici</title>
+<meta name="description" content="Pronájem Červené Chaty v Dolní Moravici v Jeseníkách. Celá chata jen pro vás, v areálu restaurace, wellness a dětský koutek. Víkendové i delší pobyty.">
+<!-- Dokud jsou na webu nepotvrzené údaje, vyhledávače ho nesmí ukazovat. Před spuštěním odebrat i v souboru _headers. -->
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#48130c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Červená Chata v Dolní Moravici">
+<meta property="og:description" content="Dřevěná chata v Jeseníkách na víkend i na delší pobyt.">
+<meta property="og:image" content="https://jimmyczech1.github.io/Chata-Dolni-Moravice/fotky/nahled.jpg">
+<meta property="og:url" content="https://jimmyczech1.github.io/Chata-Dolni-Moravice/">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="preload" href="pisma/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="pisma/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<p style="margin:0;padding:10px 20px;background:#fff3c4;color:#2b1a00;text-align:center;font-size:16px">Pracovní ukázka. Obsazené termíny jsou vymyšlené, ceny zkušební a formulář nic neodesílá.</p>
+<header class="top" id="top">
+  <a href="#uvod" data-nazev>Červená Chata v Dolní Moravici</a>
+  <nav id="nav" aria-label="Hlavní"><a href="#chata">Chata</a><a href="#areal">Areál</a><a href="#vikend">Víkend</a><a href="#vylety">Výlety</a><a href="#cenik">Ceník</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="btn light" href="#rezervace">Rezervovat</a>
+  <button id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5"/></svg></button>
+</header>
+
+<main>
+<section class="hero prkna" id="uvod">
+  <div>
+    <h1 data-nazev>Červená Chata v Dolní Moravici</h1>
+    <p>Dřevěná chata na kraji lesa, celá jen pro vás. V areálu najdete restauraci, wellness i dětský koutek.</p>
+    <strong id="wkt">Vyberte si víkend, pátek až neděle</strong>
+    <div class="wk" id="wk"><p class="wide">Načítám volné víkendy…</p></div>
+    <button class="dalsi" id="dalsi" type="button" hidden>Ukázat další víkendy</button>
+  </div>
+  <picture><img src="fotky/chata-1600.jpg" srcset="fotky/chata-800.jpg 800w, fotky/chata-1600.jpg 1600w" sizes="(max-width:800px) 100vw, 50vw" width="1600" height="1716" alt="Červená dřevěná chata číslo 38 s bílými okny a taškovou střechou" fetchpriority="high"></picture>
+</section>
+
+<section class="band facts" aria-label="Ve zkratce" id="facts" hidden></section>
+
+<section class="band two" id="chata">
+  <div>
+    <h2>Celá chata jen pro vás</h2>
+    <p style="margin-top:20px">Pronajímáme jednu chatu vždy jen jedné partě. Dole se vaří a povídá, nahoře v podkroví se spí. Na okně kvete vřes a ptáci mají vlastní krmítko.</p>
+    <ul class="ticks">
+      <li>Dvě podlaží, ložnice v podkroví</li><li>Kuchyňka pro vlastní vaření</li>
+      <li>Ložní prádlo i energie v ceně úklidu</li><li>Wi-Fi a televize</li>
+    </ul>
+  </div>
+  <div class="okno"><img src="fotky/okno.jpg" width="900" height="922" alt="Bílé okno v červené prkenné stěně, na parapetu vřes a krmítko pro ptáky" loading="lazy"><img src="fotky/kvetiny.jpg" width="1000" height="562" alt="Vřesy v květináčích před prkennou stěnou" loading="lazy"></div>
+</section>
+
+<section class="band areal" id="areal">
+  <div class="head"><h2>Restaurace, wellness a dětský koutek v areálu</h2></div>
+  <div class="trojice">
+    <div><svg viewBox="0 0 120 96" aria-hidden="true"><ellipse cx="60" cy="82" rx="46" ry="6" fill="#48130c" opacity=".14"/><circle cx="60" cy="50" r="34" fill="#fff"/><circle cx="60" cy="50" r="22" fill="#e1eecb"/><path d="M46 52c0-10 8-16 17-13 9-2 14 6 11 13-3 8-26 9-28 0Z" fill="#a3301b"/><path d="M58 44c5-5 11-4 14-1-3 5-9 6-14 1Z" fill="#2b5726"/><path d="M11 22v16a6 6 0 0 0 5 6v36h4V44a6 6 0 0 0 5-6V22h-3v14h-2V22h-4v14h-2V22ZM104 22c-6 4-8 14-8 26h5v32h4V22Z" fill="#48130c"/></svg><h3>Restaurace</h3><p>Nechce se vám vařit? Najíst se můžete přímo v areálu.</p></div>
+    <div><svg viewBox="0 0 120 96" aria-hidden="true"><ellipse cx="60" cy="82" rx="46" ry="6" fill="#48130c" opacity=".14"/><path d="M42 32c-7-8 7-12 0-21M60 28c-7-8 7-12 0-21M78 32c-7-8 7-12 0-21" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M26 48h68l-6 34H32Z" fill="#a3301b"/><path d="M28 58h64l-1 6H29ZM31 74h58l-1 6H32Z" fill="#48130c"/><ellipse cx="60" cy="48" rx="34" ry="8" fill="#7fb7c9"/><path d="M72 47 104 22" stroke="#48130c" stroke-width="5" stroke-linecap="round"/><ellipse cx="68" cy="48" rx="11" ry="5" fill="#e6b98a"/></svg><h3>Wellness</h3><p>Po dni na horách nebo na lyžích se můžete zahřát a odpočinout si.</p></div>
+    <div><svg viewBox="0 0 120 96" aria-hidden="true"><ellipse cx="60" cy="82" rx="46" ry="6" fill="#48130c" opacity=".14"/><rect x="20" y="50" width="32" height="32" rx="3" fill="#2b5726"/><rect x="54" y="50" width="32" height="32" rx="3" fill="#fff"/><path d="M37 48 53 20l16 28Z" fill="#a3301b"/><circle cx="36" cy="66" r="8" fill="#e1eecb"/><path d="m70 57 3 6 6 1-4 5 1 6-6-3-6 3 1-6-4-5 6-1Z" fill="#b0215a"/><circle cx="98" cy="71" r="11" fill="#efb93a"/><path d="M88 67c6 4 14 4 20 0" fill="none" stroke="#48130c" stroke-width="2.5"/></svg><h3>Dětský koutek</h3><p>Děti si mají kde hrát, i když se zrovna nechystáte na výlet.</p></div>
+  </div>
+  <p class="note">Otevírací dobu a ceny vám rádi řekneme před příjezdem.</p>
+</section>
+
+<section id="vikend">
+  <div class="krajina">
+    <div class="head"><h2>Jak může vypadat váš víkend</h2><div class="tabs" id="tabs" role="group" aria-label="Roční období"></div></div>
+    <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Kresba krajiny s Pradědem a červenou chatou">
+      <circle cx="1130" cy="190" r="52" fill="#fff" opacity=".9"/>
+      <path fill="var(--h1)" d="M0 390C130 350 230 340 350 352S560 300 690 262c60-18 120-22 180 0 130 46 230 62 330 70s170-14 240-28V600H0Z"/>
+      <g fill="var(--deep)"><path d="M770 256l5-62h12l5 62Z"/><path d="M766 236h30v-10h-30Z"/><path fill="var(--hot)" d="M779 194v-46h4v46Z"/></g>
+      <path fill="var(--h2)" d="M0 432c160-60 300-40 430-52s230-52 350-34 210 58 340 46 220-50 320-46V600H0Z"/>
+      <path fill="var(--h3)" d="M0 470c190-64 330-20 500-42s280-34 440 4 330 10 500-30V600H0Z"/>
+      <path fill="var(--h4)" d="M0 512c220-50 420 6 640-20s330-20 480 6 220 0 320-20V600H0Z"/>
+      <g fill="var(--strom)" id="les"></g>
+      <g><path fill="#5d1a0f" d="M1010 520v-52l34-46 34 46v52Z"/><path fill="#a3301b" d="M1078 520v-52h98v52Z"/><path fill="#7d4a3d" d="M1038 418h100l46 54H1080Z"/><path fill="#5b332a" d="M1044 414l-44 60 8 5 36-50 34 46 6-6Z"/><path fill="#fff" d="M1074 474h5v46h-5ZM1032 466h24v28h-24ZM1100 482h24v24h-24ZM1140 480h20v40h-20Z"/><path fill="#ffd98a" d="M1036 470h16v20h-16ZM1104 486h16v16h-16Z"/><path fill="#5d1a0f" d="M1144 484h12v36h-12Z"/></g>
+      <path fill="var(--h5)" d="M0 560c240-46 460-20 700-34s500-30 740 0V600H0Z"/>
+    </svg>
+  </div>
+  <div class="band vikend"><div class="days" id="days" aria-live="polite"></div></div>
+</section>
+
+<section style="padding-block:clamp(60px,8vw,116px)" id="galerie">
+  <h2 style="padding:0 var(--kraj) clamp(24px,3vw,40px)">Podívejte se zblízka</h2>
+  <div class="gal" id="gal"></div>
+</section>
+
+<section class="band trips" id="vylety">
+  <div class="head"><h2>Kam od chaty vyrazit</h2><p>Od rozhledny za vsí po nejvyšší horu Moravy.</p></div>
+  <div class="tl" id="tl"></div>
+  <p class="autori" id="autori"></p>
+</section>
+
+<section class="band two" id="cenik" style="align-items:start">
+  <div><h2>Ceník</h2>
+    <p style="margin:16px 0 20px">Platíte za celou chatu, ne za osobu.</p>
+    <table><thead><tr><th>Chata za noc</th><th>Ne až čt</th><th>Pá a so</th></tr></thead><tbody id="rates"></tbody></table>
+  </div>
+  <dl class="plus" id="plus" hidden></dl>
+</section>
+
+<section class="band prkna" id="rezervace">
+  <div class="head"><h2>Rezervace</h2><p>Klikněte na den příjezdu a potom na den odjezdu. Cena se spočítá hned. Odesláním pošlete nezávaznou poptávku, termín vám potvrdíme e-mailem nebo telefonicky.</p></div>
+  <div class="hotovo" id="chyba" role="alert" hidden><h3>Obsazenost se teď nepodařilo načíst</h3><p>Zkontrolujte připojení a zkuste to znovu.</p><button class="btn" type="button" id="znovu" style="justify-self:start">Načíst znovu</button></div>
+  <div class="hotovo" id="hotovo" tabindex="-1" hidden><h2>Ukázka: takhle host uvidí potvrzení</h2><p>Termín zatím není blokovaný. Poslali jsme vám e-mail se shrnutím a brzy se ozveme. Když ho nevidíte, podívejte se do spamu.</p></div>
+  <div class="book" id="book" hidden>
+    <div class="pick">
+      <div class="calhead"><button type="button" id="prev" aria-label="Předchozí měsíc">←</button><strong id="hint" aria-live="polite"></strong><button type="button" id="next" aria-label="Další měsíc">→</button></div>
+      <div class="months" id="months"></div>
+      <p class="note" style="margin-top:14px">Přeškrtnuté dny jsou obsazené.</p>
+      <form id="form">
+        <label>Dospělí<input id="dospeli" type="number" inputmode="numeric" min="1" value="2" required></label>
+        <label>Děti do 18 let<input id="deti" type="number" inputmode="numeric" min="0" value="0" required></label>
+        <label class="check wide"><input id="pes" type="checkbox"><span id="psi">Přivezeme psa</span></label>
+        <label>Jméno a příjmení<input id="jmeno" autocomplete="name" minlength="2" maxlength="150" required></label>
+        <label>Telefon<input id="telefon" type="tel" autocomplete="tel" pattern="\+?[0-9 ()\/\-]{6,39}" title="Číslo, například +420 555 000 000" maxlength="40" required></label>
+        <label class="wide">E-mail<input id="email" type="email" autocomplete="email" maxlength="200" required></label>
+        <label class="wide">Vzkaz<textarea id="vzkaz" rows="3" maxlength="2000" placeholder="Třeba čas příjezdu nebo dětská postýlka"></textarea></label>
+        <label class="past" aria-hidden="true">Web<input id="web" tabindex="-1" autocomplete="off"></label>
+        <div class="wide" id="robot"></div>
+      </form>
+    </div>
+    <aside class="sum" aria-label="Souhrn"><div>
+      <h3>Váš pobyt</h3>
+      <dl id="sum"></dl>
+      <div><span>Celkem</span><div class="total" id="total" aria-live="polite"></div></div>
+      <p class="note" id="pozn"></p>
+      <p id="msg" role="status"></p>
+      <button class="btn" form="form" id="odeslat">Odeslat poptávku</button>
+      <p class="note">Údaje použijeme jen k vyřízení poptávky. <a href="osobni-udaje.html">Jak s nimi zacházíme</a></p>
+    </div></aside>
+  </div>
+</section>
+
+<section class="band two" id="pravidla" style="align-items:start">
+  <h2>Než přijedete</h2>
+  <div>
+    <details open><summary>Kdy můžeme přijet a kdy musíme odjet?</summary><p id="casy">Přesný čas příjezdu a odjezdu vám potvrdíme s rezervací.</p></details>
+    <details><summary>Můžeme vzít psa?</summary><p>Ano, po domluvě. Zaškrtněte ho v rezervaci.</p></details>
+    <details><summary>Co si máme přivézt?</summary><p>Jídlo, ručníky, přezůvky a pevné boty. V zimě i sněhové řetězy do auta.</p></details>
+    <details><summary>Co když se nám změní plány?</summary><p id="storno">Storno podmínky vám pošleme s potvrzením rezervace.</p></details>
+    <details><summary>Jak se platí?</summary><p>Po potvrzení rezervace vám pošleme pokyny k platbě. Kartou přes web se zatím platit nedá.</p></details>
+  </div>
+</section>
+
+<section class="band contact two" id="kontakt">
+  <div><h2>Najdete nás v Dolní Moravici</h2>
+    <dl><div><dt>Adresa</dt><dd>Dolní Moravice, okres Bruntál</dd></div>
+    <div data-pole="telefon" hidden><dt>Telefon</dt><dd><a></a></dd></div>
+    <div data-pole="email" hidden><dt>E-mail</dt><dd><a></a></dd></div>
+    <div data-pole="provozovatel" hidden><dt>Provozovatel</dt><dd></dd></div></dl>
+    <a class="btn light" href="https://mapy.com/cs/zakladni?q=Doln%C3%AD%20Moravice" target="_blank" rel="noopener">Otevřít mapu</a>
+  </div>
+  <img src="fotky/rano.jpg" width="932" height="1000" alt="Ranní slunce mezi stromy, v popředí truhlík s vřesem" loading="lazy">
+</section>
+</main>
+<footer><span data-nazev>Červená Chata v Dolní Moravici</span><a href="osobni-udaje.html">Osobní údaje</a></footer>
+
+<dialog id="dlg" aria-label="Fotografie"><img id="big" alt=""><div><p id="cap"></p><button id="dp" aria-label="Předchozí">←</button><button id="dn" aria-label="Další">→</button><button id="dx" aria-label="Zavřít">×</button></div></dialog>
+<noscript><p style="padding:20px">Kalendář a rezervace potřebují zapnutý JavaScript.</p></noscript>
+<script type="module" src="web.js"></script>
+</body>
+</html>
