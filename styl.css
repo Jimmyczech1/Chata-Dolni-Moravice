@@ -59,6 +59,7 @@ button{cursor:pointer}
 .facts b{display:block;font:700 clamp(24px,2.5vw,34px)/1.1 "Zilla Slab",serif}
 
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.kuchyn{padding-top:0}@media(min-width:801px){.kuchyn .okno{order:-1}}
 .ticks{list-style:none;margin:32px 0 0;padding:0}
 .ticks li{padding:14px 0 14px 40px;border-top:1px solid var(--line);font-size:19px;font-weight:500;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cpath d='M3 12l5 5L19 5' fill='none' stroke='%23b0215a' stroke-width='3'/%3E%3C/svg%3E") 4px 18px no-repeat}
 .okno{padding:0;position:relative}
@@ -88,9 +89,9 @@ button{cursor:pointer}
 .days h3{font-size:34px;color:var(--green);margin-bottom:14px}
 .days p{font-size:18px}.days p+p{margin-top:12px}
 
-.gal{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:repeat(2,clamp(150px,23vw,320px));gap:12px;padding-inline:var(--kraj)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,21vw,300px);gap:12px;padding-inline:var(--kraj)}
 .gal button{padding:0;border:0;background:none;overflow:hidden;border-radius:4px}
-.gal button:first-child{grid-row:span 2}
+.gal button:first-child{grid-row:span 2;grid-column:span 2}
 .gal img{height:100%;width:100%;object-fit:cover;transition:transform .5s}.gal button:hover img{transform:scale(1.03)}
 dialog{border:0;padding:0;background:none;max-width:min(1100px,94vw);color:#fff}
 dialog::backdrop{background:#210906f2}
@@ -181,7 +182,7 @@ footer{background:#300b06;color:#efd3cc;padding:28px var(--kraj);font-size:15px;
 .wk{grid-template-columns:repeat(2,minmax(0,1fr))}
 form{grid-template-columns:minmax(0,1fr)}form .pul{grid-column:auto}
 .tl{gap:40px}.trojice{gap:32px}
-.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}
 .gal button{aspect-ratio:1}.gal button:first-child{grid-row:auto;grid-column:1/-1;aspect-ratio:1.15}
 .tabs button{padding-inline:16px}
 .top>a:first-child{font-size:19px}.top .btn{padding-inline:14px}.top{gap:10px}

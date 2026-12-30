@@ -31,7 +31,8 @@ $('les').innerHTML = [[40, 545, 150], [105, 550, 110], [160, 548, 170], [225, 55
   .map(([x, y, v]) => { const s = v * 0.2; return `<path d="M${x} ${y - v}l${s * 0.55} ${v * 0.36}h${-s * 0.2}l${s * 0.55} ${v * 0.32}h${-s * 0.2}l${s * 0.6} ${v * 0.32}h${-s * 2.6}l${s * 0.6} ${-v * 0.32}h${-s * 0.2}l${s * 0.55} ${-v * 0.32}h${-s * 0.2}Z"/>` }).join('')
 
 /* galerie */
-const FOTKY = [['chata-1600', 'Chata číslo 38', 'chata-800'], ['okno', 'Vřes a krmítko na okně'], ['vres', 'Vřes v ranním slunci'], ['rano', 'Ráno mezi stromy'], ['kvetiny', 'Podzimní vřesy u stěny']]
+const FOTKY = [['zima', 'Chata pod sněhem'], ['linka', 'Kuchyňka'], ['okno', 'Vřes a krmítko na okně'], ['chata-1600', 'Chata číslo 38', 'chata-800'], ['drez', 'Pracovní deska s osvětlením'],
+  ['vres', 'Vřes v ranním slunci'], ['kuchynka', 'Varná deska, dřez a myčka'], ['rano', 'Ráno mezi stromy'], ['kvetiny', 'Podzimní vřesy u stěny']]
 $('gal').append(...FOTKY.map(([s, popis, maly], i) => el('button', { type: 'button', ariaLabel: `Zvětšit: ${popis}`, onclick: () => { ukaz(i); $('dlg').showModal() } }, el('img', { src: `fotky/${maly ?? s}.jpg`, alt: '', loading: 'lazy' }))))
 let foto = 0
 const ukaz = (i) => { foto = (i + FOTKY.length) % FOTKY.length; $('big').src = `fotky/${FOTKY[foto][0]}.jpg`; $('big').alt = $('cap').textContent = FOTKY[foto][1] }
@@ -52,7 +53,7 @@ $('tl').append(...[
 
 /* Licence CC BY-SA vyžaduje autora, odkaz na originál a zmínku o úpravě. S vlastními fotkami řádek zmizí. */
 const AUTORI = [['Rozhledna', 'Danuše Kotrlová', 'Nová_Ves,_rozhledna.jpg'], ['Karlov', 'Palickap', 'Karlov_pod_Pradědem,_vleky.jpg'], ['Praděd', 'MrPetr', 'TV_tower_Praděd,_Jeseníky.jpg'],
-  ['Velká kotlina', 'Petr Štefek', 'Velký_kotel_od_jihu.jpg'], ['Karlova Studánka', 'Palickap', 'Karlova_Studánka,_lázeňský_park_(2).jpg'], ['Rešovské vodopády', 'Danuše Kotrlová', 'Rešovské_vodopády_na_podzim_02.jpg']]
+  ['Velká kotlina', 'Petr Štefek', 'Velký_kotel_od_jihu.jpg'], ['Karlova Studánka', 'Vlach Pavel', 'Karlova_Studánka,_Libuše.jpg'], ['Rešovské vodopády', 'Danuše Kotrlová', 'Rešovské_vodopády_na_podzim_02.jpg']]
 const odkaz = (href, textContent) => el('a', { href, textContent, target: '_blank', rel: 'noopener' })
 $('autori').append('Fotky výletů z Wikimedia Commons, oříznuté, licence ', odkaz('https://creativecommons.org/licenses/by-sa/4.0/deed.cs', 'CC BY-SA 4.0'), ': ',
   ...AUTORI.flatMap(([misto, autor, soubor], i) => [i ? ', ' : '', odkaz(`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(soubor)}`, misto), ` (${autor})`]), '.')
