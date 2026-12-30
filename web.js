@@ -51,9 +51,10 @@ $('tl').append(...[
 ].map(([f, n, t, p]) => el('div', {}, el('img', { src: `fotky/vylety/${f}.jpg`, alt: n, width: 900, height: 600, loading: 'lazy' }), el('h3', { textContent: n }), el('small', { textContent: t }), el('p', { textContent: p }),
   el('a', { href: `https://mapy.com/cs/turisticka?q=${encodeURIComponent(n)}`, target: '_blank', rel: 'noopener', textContent: 'Ukázat na mapě', ariaLabel: `Ukázat na mapě: ${n}` }))))
 
-/* Licence CC BY-SA vyžaduje autora, odkaz na originál a zmínku o úpravě. S vlastními fotkami řádek zmizí. */
-const AUTORI = [['Rozhledna', 'Danuše Kotrlová', 'Nová_Ves,_rozhledna.jpg'], ['Karlov', 'Palickap', 'Karlov_pod_Pradědem,_vleky.jpg'], ['Praděd', 'MrPetr', 'TV_tower_Praděd,_Jeseníky.jpg'],
-  ['Velká kotlina', 'Petr Štefek', 'Velký_kotel_od_jihu.jpg'], ['Karlova Studánka', 'Vlach Pavel', 'Karlova_Studánka,_Libuše.jpg'], ['Rešovské vodopády', 'Danuše Kotrlová', 'Rešovské_vodopády_na_podzim_02.jpg']]
+/* Karlov a Karlova Studánka jsou použité se svolením (viz docs/zmeny-textu.md), ostatní z Wikimedia Commons.
+   Licence CC BY-SA vyžaduje autora, odkaz na originál a zmínku o úpravě. S vlastními fotkami řádek zmizí. */
+const AUTORI = [['Rozhledna', 'Danuše Kotrlová', 'Nová_Ves,_rozhledna.jpg'], ['Praděd', 'MrPetr', 'TV_tower_Praděd,_Jeseníky.jpg'],
+  ['Velká kotlina', 'Petr Štefek', 'Velký_kotel_od_jihu.jpg'], ['Rešovské vodopády', 'Danuše Kotrlová', 'Rešovské_vodopády_na_podzim_02.jpg']]
 const odkaz = (href, textContent) => el('a', { href, textContent, target: '_blank', rel: 'noopener' })
 $('autori').append('Fotky výletů z Wikimedia Commons, oříznuté, licence ', odkaz('https://creativecommons.org/licenses/by-sa/4.0/deed.cs', 'CC BY-SA 4.0'), ': ',
   ...AUTORI.flatMap(([misto, autor, soubor], i) => [i ? ', ' : '', odkaz(`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(soubor)}`, misto), ` (${autor})`]), '.')
